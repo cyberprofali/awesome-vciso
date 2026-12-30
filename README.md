@@ -2,6 +2,10 @@
 
 A field guide for the first security review with a leadership team. Start with one critical service, one decision and a named owner. All examples are fictional.
 
+**Start with the decision** · [Funding request](decision.md) → [Rehearsal result](after-action.md)
+
+IT recovered the service in 218 minutes. Finance could use it after 260. Which timestamp belongs in the executive report?
+
 ## Run a 30-minute review
 
 | Minutes | Question | Working file |
@@ -16,8 +20,7 @@ Use the [exercise](tabletop.md) to test the decision. Update [measures](metrics.
 ## Reference shelf
 
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) for describing outcomes and assigning governance responsibilities.
-- [CISA Cybersecurity Performance Goals](https://www.cisa.gov/cross-sector-cybersecurity-performance-goals) for narrowing the first round of improvements.
 - [CIS Controls](https://www.cisecurity.org/controls) for translating a selected outcome into implementation tasks.
 - [NIST Computer Security Resource Center](https://csrc.nist.gov/publications) for checking publication versions when documenting decisions.
 
-Run `python3 check.py` to validate template structure and example references. These templates support prioritization and do not establish compliance.
+Run `python3 check.py && python3 -m unittest` to validate template structure and example references. These templates support prioritization and do not establish compliance.
