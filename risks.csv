@@ -1,0 +1,3 @@
+id,service,scenario,owner,action,evidence,status
+R01,Payroll,Restore misses four-hour window,Operations director,Run timed rehearsal,No timed test,Open
+R02,Payroll,Provider unavailable on payday,Finance lead,Validate fallback contacts,Contact list dated last year,Open

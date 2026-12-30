@@ -1,0 +1,4 @@
+day,risk_id,owner,deliverable,exit_condition
+30,R01,IT lead,Rehearsal log,Elapsed time and exceptions recorded
+60,R02,Finance lead,Fallback roster,Alternate contact confirmed
+90,R01,Operations director,Decision memo,Residual risk reviewed and signed

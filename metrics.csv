@@ -1,0 +1,3 @@
+metric,numerator,denominator,owner,frequency,trigger
+Recovery within target,Tests completed within target,All attempted tests,IT lead,Monthly,Any miss or no tests
+Provider coverage,Providers with verified fallback,Critical providers,Finance lead,Quarterly,Any gap or no inventory
